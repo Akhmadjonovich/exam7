@@ -2,15 +2,15 @@ body{
   margin: auto;
 }
 .carts {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  display: flex; 
+  flex-direction: column;
   gap: 20px;
   padding: 20px;
   justify-items: center;
+    
 }
 
 .product-card {
-  width: 100%;
   max-width: 300px;
   background: #fff7f0;
   border-radius: 10px;
@@ -108,7 +108,11 @@ body{
   font-size: 14px;
   font-weight: 600;
 }
-
+.carts_wrap {
+  display: flex;        
+  flex-wrap: wrap;      
+  gap: 16px;            
+}
 .cart {
   max-width: 500px;
   margin: 20px auto;

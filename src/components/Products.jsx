@@ -12,7 +12,7 @@ export default function ProductList() {
   }, []);
 
   return (
-    <div className="products">
+    <div className="products" style={{display: "flex", flexWrap: "wrap"}}>
       {products.map(product => (
         <ProductCard key={product.id} product={product} />
       ))}
